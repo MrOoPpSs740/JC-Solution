@@ -1,0 +1,142 @@
+[
+  {
+    "slug": "cctv-installation",
+    "title": "CCTV Installation & AMC",
+    "emoji": "📹",
+    "short": "Dome/Bullet IP Cameras, NVR/DVR, remote access, storage sizing, and maintenance.",
+    "points": [
+      "Site survey & camera placement plan",
+      "NVR/DVR configuration & mobile viewing",
+      "PoE switches, UPS, and surge protection",
+      "Cable routing, labeling, and rack dressing",
+      "Annual maintenance with health reports"
+    ],
+    "details": "We deploy IP/Analog cameras, optimize bandwidth & storage with proper bitrate & retention planning, and set up secure remote viewing with user roles."
+  },
+  {
+    "slug": "server-setup",
+    "title": "Server Setup (Windows/Linux)",
+    "emoji": "🖥️",
+    "short": "On-prem servers, AD/DNS, file shares, backup, and virtualization (Proxmox/VMware).",
+    "points": [
+      "Rack, UPS, cooling audit",
+      "AD, DNS, DHCP, GPO setup",
+      "RAID & backup strategy (local/off-site)",
+      "Virtualization (KVM/Proxmox/VMware)",
+      "Monitoring & alerting"
+    ],
+    "details": "Complete server room build-out including network, access control, and camera DVR/NVR isolation for security."
+  },
+  {
+    "slug": "networking-wifi",
+    "title": "Networking & Wi-Fi",
+    "emoji": "📡",
+    "short": "Structured cabling, L2/L3 switching, VLANs, Wi-Fi heat-maps, captive portal.",
+    "points": [
+      "CAT6/6A cabling & fiber splicing",
+      "Managed switches, VLANs, ACLs",
+      "Dual-WAN routers & failover",
+      "Controller-based Wi-Fi with heat-map",
+      "Internet content filtering"
+    ],
+    "details": "From small offices to multi-floor campuses, we design resilient LAN/WLAN with proper documentation."
+  },
+  {
+    "slug": "biometric-access",
+    "title": "Biometric & Access Control",
+    "emoji": "🧬",
+    "short": "Attendance, door controllers, turnstiles, and reporting integration.",
+    "points": [
+      "Controller & reader installation",
+      "Door strikes, magnetic locks, exit buttons",
+      "Time-attendance software setup",
+      "Integration with HRMS (optional)",
+      "Visitor management kiosk"
+    ],
+    "details": "Full access control solution with attendance analytics and compliance reports."
+  },
+  {
+    "slug": "it-amc-helpdesk",
+    "title": "IT AMC & Helpdesk",
+    "emoji": "🛠️",
+    "short": "Annual IT maintenance, troubleshooting, remote & onsite support.",
+    "points": [
+      "Proactive system health checks",
+      "Onsite & remote troubleshooting",
+      "Preventive maintenance visits",
+      "Quick SLA-based response",
+      "Asset lifecycle management"
+    ],
+    "details": "We provide complete IT AMC contracts for enterprises ensuring minimum downtime and expert support."
+  },
+  {
+    "slug": "data-backup-security",
+    "title": "Data Backup & Security",
+    "emoji": "🔐",
+    "short": "Automated backups, ransomware protection, cloud/hybrid strategies.",
+    "points": [
+      "Local & cloud backup setup",
+      "Ransomware recovery planning",
+      "Encrypted storage solutions",
+      "Disaster recovery testing",
+      "24/7 monitoring"
+    ],
+    "details": "Safeguard business-critical data with reliable, automated backup and modern data security practices."
+  },
+  {
+    "slug": "firewall-setup",
+    "title": "Firewall & Network Security",
+    "emoji": "🛡️",
+    "short": "UTM, IDS/IPS, secure VPNs, and advanced firewall policies.",
+    "points": [
+      "Next-Gen Firewall installation",
+      "VPN setup (site-to-site & remote)",
+      "Intrusion detection & prevention",
+      "Web filtering & application control",
+      "Log monitoring & reporting"
+    ],
+    "details": "Protect your infrastructure from external & internal threats with enterprise-grade firewalls."
+  },
+  {
+    "slug": "cloud-migration",
+    "title": "Cloud Migration & Management",
+    "emoji": "☁️",
+    "short": "Migrate workloads to AWS, Azure, or GCP with cost optimization.",
+    "points": [
+      "Cloud readiness assessment",
+      "Lift & shift or re-architecture",
+      "Hybrid cloud design",
+      "Monitoring & cost control",
+      "Cloud security compliance"
+    ],
+    "details": "Seamlessly move your on-prem workloads to the cloud with security and performance in mind."
+  },
+  {
+    "slug": "pbx-voip",
+    "title": "IP-PBX & VoIP Solutions",
+    "emoji": "📞",
+    "short": "Enterprise telephony with IP-PBX, SIP trunks, and call recording.",
+    "points": [
+      "On-premise & hosted PBX",
+      "IVR & call routing setup",
+      "Call recording & analytics",
+      "Integration with CRM",
+      "Secure SIP trunking"
+    ],
+    "details": "Modern VoIP solutions for reliable and cost-effective communication across branches."
+  },
+  {
+    "slug": "structured-cabling",
+    "title": "Structured Cabling & Rack Setup",
+    "emoji": "🧵",
+    "short": "End-to-end CAT6, CAT6A, fiber optic cabling, rack dressing & labeling.",
+    "points": [
+      "Fiber splicing & termination",
+      "Cable tray, patch panel setup",
+      "Rack mounting & power management",
+      "Documentation & labeling",
+      "Testing & certification"
+    ],
+    "details": "Professional cabling solutions to ensure high-speed, fault-free connectivity for IT infrastructure."
+  }
+]

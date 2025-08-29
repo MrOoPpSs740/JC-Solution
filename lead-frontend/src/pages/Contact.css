@@ -1,0 +1,226 @@
+/* ===========================
+   CONTACT — Modern Sleek UI
+   (Drop-in: no JSX change needed)
+   =========================== */
+
+/* Section heading polish */
+.section > h2{
+    font-size: clamp(22px, 3.4vw, 30px);
+    margin: 0 0 6px;
+    background: linear-gradient(90deg,#9ad1ff,#9effa9);
+    -webkit-background-clip:text; background-clip:text; color:transparent;
+  }
+  .section .muted{ color:#9fb3cf; margin-bottom: 14px; }
+  
+  /* Card container */
+  .form{
+    --ring: rgba(100,170,255,.22);
+    --bg1:#0e1523; --bg2:#0b1322;
+    position: relative;
+    background: linear-gradient(180deg, var(--bg1), #0c1526);
+    border:1px solid #1d293f;
+    border-radius: 18px;
+    padding: 18px;
+    box-shadow: 0 16px 36px rgba(0,0,0,.35), inset 0 1px 0 rgba(255,255,255,.02);
+    overflow: hidden;
+  }
+  
+  /* soft ambient accent */
+  .form::before{
+    content:''; position:absolute; inset:-1px -1px auto -1px; height: 120px;
+    background: radial-gradient(60% 80% at 12% 0%, rgba(100,170,255,.10), transparent 60%),
+                radial-gradient(45% 70% at 100% 0%, rgba(110,255,170,.08), transparent 65%);
+    pointer-events: none;
+  }
+  
+  /* 2-column grid (auto on mobile) */
+  .grid2{
+    display:grid; gap:14px; grid-template-columns: 1fr 1fr;
+  }
+  @media (max-width: 640px){ .grid2{ grid-template-columns: 1fr; } }
+  
+  /* Field group */
+  .field{
+    display: flex; flex-direction: column; gap: 8px;
+  }
+  
+  /* Label */
+  .field label{
+    color:#b8cae3; font-size: 13px; letter-spacing: .2px;
+  }
+  
+  /* Inputs / selects / textarea (glass) */
+  .field input,
+  .field textarea,
+  .field select{
+    width:100%;
+    background:
+      linear-gradient(180deg, rgba(255,255,255,.02), rgba(255,255,255,.0)) ,
+      linear-gradient(180deg, #0c1526, #0a1120);
+    border:1px solid #1e2a42;
+    color:#d9ecff;
+    border-radius: 14px;
+    padding: 12px 14px;
+    outline: none;
+    transition: border-color .15s ease, box-shadow .15s ease, transform .06s ease;
+    box-shadow: 0 0 0 0 var(--ring);
+  }
+  
+  /* Placeholder color for textarea (optional) */
+  .field textarea::placeholder{ color:#7f97b8; }
+  
+  /* Focus ring */
+  .field input:focus,
+  .field textarea:focus,
+  .field select:focus{
+    border-color:#2c5c97;
+    box-shadow: 0 0 0 6px var(--ring);
+  }
+  
+  /* Subtle press on input click */
+  .field input:active,
+  .field textarea:active,
+  .field select:active{ transform: translateY(0); }
+  
+  /* Textarea size */
+  .field textarea{ min-height: 110px; resize: vertical; }
+  
+  /* Select styling (consistent) */
+  .field select{
+    appearance: none;
+    background-image:
+      linear-gradient(180deg, rgba(255,255,255,.02), rgba(255,255,255,0)) ,
+      linear-gradient(180deg, #0c1526, #0a1120),
+      url("data:image/svg+xml,%3Csvg width='20' height='20' viewBox='0 0 20 20' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M5 7l5 5 5-5' stroke='%23cfe6ff' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E");
+    background-repeat: no-repeat, no-repeat, no-repeat;
+    background-position: 0 0, 0 0, right 12px center;
+    background-size: auto, auto, 20px;
+    padding-right: 38px;
+  }
+  
+  /* Submit button — premium */
+  .form .btn{
+    margin-top: 2px;
+    background: linear-gradient(180deg, #32a5ff, #1f7dd4);
+    color:#06101a;
+    border:none; border-radius: 14px;
+    padding: 12px 16px; font-weight: 700;
+    box-shadow: 0 10px 22px rgba(50,165,255,.25);
+    transition: transform .12s ease, filter .18s ease, box-shadow .18s ease;
+  }
+  .form .btn:hover{
+    filter: brightness(1.07);
+    transform: translateY(-1px);
+    box-shadow: 0 16px 28px rgba(50,165,255,.32);
+  }
+  .form .btn:active{ transform: translateY(0); }
+  
+  /* Micro validation hint (optional) */
+  .field input:required:invalid,
+  .field select:required:invalid{
+    border-color: #2a3a56;
+  }
+  .field input:user-invalid,
+  .field select:user-invalid{ border-color: #6a2a2a; }
+  
+  /* Tiny divider after form (optional visual rhythm) */
+  .gap{ height: 16px; }
+  
+  /* ---------- Toast (integration polish) ---------- */
+  /* keep your existing Toast CSS — these tweaks just add crisp edges */
+  .toast{
+    border-radius: 14px;
+  }
+  .toast .toast-x{ backdrop-filter: blur(2px); }
+  
+  /* ---------- Subtle fade-in on mount ---------- */
+  @keyframes formIn { from{opacity:0; transform: translateY(8px)} to{opacity:1; transform:none} }
+  .form{ animation: formIn .35s cubic-bezier(.2,.8,.2,1); }
+  
+
+  /* ===== Submit Button Premium Style ===== */
+.form .btn{
+    margin-top: 12px;
+    background: linear-gradient(135deg, #32a5ff, #1dd1a1);
+    color:#06101a;
+    border:none; 
+    border-radius: 14px;
+    padding: 14px 22px; 
+    font-weight: 700;
+    font-size: 16px;
+    letter-spacing: .3px;
+    cursor:pointer;
+    box-shadow: 0 8px 22px rgba(50,165,255,.35), inset 0 1px 0 rgba(255,255,255,.15);
+    transition: transform .18s ease, filter .2s ease, box-shadow .25s ease;
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .form .btn::before{
+    content:"";
+    position:absolute; inset:0;
+    background:linear-gradient(120deg, rgba(255,255,255,.3), transparent 60%);
+    transform:translateX(-100%);
+    transition: transform .6s ease;
+  }
+  .form .btn:hover::before{ transform:translateX(100%); }
+  .form .btn:hover{
+    filter: brightness(1.1);
+    transform: translateY(-2px);
+    box-shadow: 0 14px 28px rgba(50,165,255,.4), inset 0 1px 0 rgba(255,255,255,.2);
+  }
+  .form .btn:active{
+    transform: translateY(0);
+    box-shadow: 0 6px 12px rgba(50,165,255,.25);
+  }
+  
+  /* ===== Office Section ===== */
+  .section h3{
+    margin-top: 20px;
+    font-size: 20px;
+    background: linear-gradient(90deg, #6bc1ff, #9effa9);
+    -webkit-background-clip:text;
+    background-clip:text;
+    color:transparent;
+  }
+  
+  .office-box{
+    display:flex;
+    align-items:flex-start;
+    gap:12px;
+    background:#0c1526;
+    border:1px solid #1d2a42;
+    border-radius:14px;
+    padding:14px 16px;
+    margin-top:10px;
+    max-width: 420px;
+    box-shadow: 0 6px 18px rgba(0,0,0,.25);
+    animation: fadeIn .4s ease;
+  }
+  
+  .office-icon{
+    width:42px; height:42px;
+    border-radius:12px;
+    background: linear-gradient(135deg,#32a5ff33,#9effa933);
+    border:1px solid #2c445e;
+    display:grid; place-items:center;
+    font-size:20px; color:#9cd1ff;
+  }
+  
+  .office-text{
+    display:flex; flex-direction:column;
+    gap:4px;
+  }
+  .office-text strong{
+    color:#eaf4ff; font-size:15px;
+  }
+  .office-text span{
+    color:#9fb3cf; font-size:14px;
+  }
+  
+  /* Small fade animation */
+  @keyframes fadeIn{
+    from{opacity:0; transform: translateY(6px)}
+    to{opacity:1; transform:none}
+  }
+  
